@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MilitaryAircraft>
+    <Plane id="fail1">
+        <Model>Fail Plane</Model>
+        <Origin>Nowhere</Origin>
+        <Chars>
+            <Type>винищувач</Type>
+            <Crew>1</Crew>
+            <Armament>
+                <Rockets>15</Rockets> <Radar>true</Radar>
+            </Armament>
+        </Chars>
+        <Parameters>
+            <Length>10</Length>
+            <Width>10</Width>
+            <Height>10</Height>
+        </Parameters>
+        <Price>100</Price>
+    </Plane>
+</MilitaryAircraft>

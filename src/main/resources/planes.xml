@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MilitaryAircraft xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="planes.xsd">
+
+    <Plane id="f16">
+        <Model>F-16 Fighting Falcon</Model>
+        <Origin>USA</Origin>
+        <Chars>
+            <Type>винищувач</Type>
+            <Crew>1</Crew>
+            <Armament>
+                <Rockets>6</Rockets>
+                <Radar>true</Radar>
+            </Armament>
+        </Chars>
+        <Parameters>
+            <Length>15.06</Length>
+            <Width>9.96</Width>
+            <Height>4.88</Height>
+        </Parameters>
+        <Price>18000000</Price>
+    </Plane>
+
+    <Plane id="mig31">
+        <Model>MiG-31</Model>
+        <Origin>USSR</Origin>
+        <Chars>
+            <Type>перехоплювач</Type>
+            <Crew>2</Crew>
+            <Armament>
+                <Rockets>4</Rockets>
+                <Radar>true</Radar>
+            </Armament>
+        </Chars>
+        <Parameters>
+            <Length>22.69</Length>
+            <Width>13.46</Width>
+            <Height>6.15</Height>
+        </Parameters>
+        <Price>33000000</Price>
+    </Plane>
+
+    <Plane id="u2s">
+        <Model>U-2 Dragon Lady</Model>
+        <Origin>USA</Origin>
+        <Chars>
+            <Type>розвідник</Type>
+            <Crew>1</Crew>
+        </Chars>
+        <Parameters>
+            <Length>19.2</Length>
+            <Width>31.4</Width>
+            <Height>4.8</Height>
+        </Parameters>
+        <Price>9000000</Price>
+    </Plane>
+</MilitaryAircraft>

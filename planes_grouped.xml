@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><AircraftByTypes>
+    <Group category="винищувач">
+        <AircraftSummary>
+            <Model>F-16 Fighting Falcon</Model>
+            <Price>18000000</Price>
+        </AircraftSummary>
+    </Group>
+    <Group category="перехоплювач">
+        <AircraftSummary>
+            <Model>MiG-31</Model>
+            <Price>33000000</Price>
+        </AircraftSummary>
+    </Group>
+    <Group category="розвідник">
+        <AircraftSummary>
+            <Model>U-2 Dragon Lady</Model>
+            <Price>9000000</Price>
+        </AircraftSummary>
+    </Group>
+</AircraftByTypes>

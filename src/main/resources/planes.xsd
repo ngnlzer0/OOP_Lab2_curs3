@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:simpleType name="PlaneTypeEnum">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="літак підтримки"/>
+            <xs:enumeration value="супроводу"/>
+            <xs:enumeration value="винищувач"/>
+            <xs:enumeration value="перехоплювач"/>
+            <xs:enumeration value="розвідник"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="RocketCount">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="10"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="CrewCount">
+        <xs:restriction base="xs:int">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="ArmamentType">
+        <xs:sequence>
+            <xs:element name="Rockets" type="RocketCount"/>
+            <xs:element name="Radar" type="xs:boolean"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="CharsType">
+        <xs:sequence>
+            <xs:element name="Type" type="PlaneTypeEnum"/>
+            <xs:element name="Crew" type="CrewCount"/>
+            <xs:element name="Armament" type="ArmamentType" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="ParametersType">
+        <xs:sequence>
+            <xs:element name="Length" type="xs:double"/>
+            <xs:element name="Width" type="xs:double"/>
+            <xs:element name="Height" type="xs:double"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="PlaneType">
+        <xs:sequence>
+            <xs:element name="Model" type="xs:string"/>
+            <xs:element name="Origin" type="xs:string"/>
+            <xs:element name="Chars" type="CharsType"/>
+            <xs:element name="Parameters" type="ParametersType"/>
+            <xs:element name="Price" type="xs:long"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:ID" use="required"/>
+    </xs:complexType>
+
+    <xs:element name="MilitaryAircraft">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Plane" type="PlaneType" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
